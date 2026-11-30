@@ -65,3 +65,7 @@ yarn-error.log*
 coverage/
 *.tsbuildinfo
 # ===== END standardized =====
+
+# Agent instruction files stay on the maintainer's machine; they are never published.
+CLAUDE.md
+AGENTS.md
